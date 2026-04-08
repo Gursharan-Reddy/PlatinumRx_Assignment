@@ -1,0 +1,6 @@
+1. populate 'ticket_created_at' in feedbacks[cite: 32]:
+   Formula: =VLOOKUP(A2, ticket!E:B, 2, FALSE)
+   (Matches cms_id to fetch created_at) [cite: 37, 39]
+
+2. Outlet-wise count (Same Day)[cite: 33, 34]:
+   Formula: =COUNTIFS(outlet_range, "ID", created_range, ">=date", closed_range, "<date+1")
